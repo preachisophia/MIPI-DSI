@@ -2,6 +2,8 @@
 VERIFY/bin/*
 !VERIFY/bin/Makefile
 !VERIFY/bin/configure.csh
+!VERIFY/bin/cm_hier.cfg
+!VERIFY/bin/cm_assert_hier.cfg
 
 # generated AHB VIP model directory (make vip)
 vip/

@@ -1,0 +1,85 @@
+Assertions
+
+
+Assertions by Category
+           ASSERT PROPERTIES SEQUENCES
+Total          21         15         0
+Category 0     21         15         0
+
+-------------------------------------------------------------------------------
+
+Assertions by Severity
+           ASSERT PROPERTIES SEQUENCES
+Total          21         15         0
+Severity 0     21         15         0
+
+-------------------------------------------------------------------------------
+
+Summary for Assertions
+                 NUMBER PERCENT
+Total Number         21  100.00
+Uncovered             0    0.00
+Success              21  100.00
+Failure               0    0.00
+Incomplete            0    0.00
+Without Attempts      0    0.00
+
+-------------------------------------------------------------------------------
+
+Summary for Cover Properties
+             NUMBER PERCENT
+Total Number     15  100.00
+Uncovered         0    0.00
+Matches          15  100.00
+
+-------------------------------------------------------------------------------
+
+Detail Report for Assertions
+
+Assertions Success:
+       ASSERTIONS       CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.A_LINE_TO_PACKET           0        0 27260536           6926        0          0
+top.A_PACKET_DONE_PULSE        0        0 27260536           6926        0          0
+top.d_if.DC_A1                 0        0 10904286       10754632        0          0
+top.d_if.DC_A2                 0        0 10904286             82        0          0
+top.d_if.DC_A3                 0        0 10904286          68745        0          0
+top.d_if.DC_A4                 0        0 10904286            641        0          0
+top.p_if.PPI_A2                0        0 27260536        8143486        0          0
+top.p_if.PPI_A3                0        0 27260536        8142511        0          0
+top.p_if.PPI_A4                0        0 27260536        8134675        0          0
+top.p_if.PPI_A5                0        0 27260536        8134116        0          0
+top.p_if.PPI_A6                0        0 27260536       27260536        0          0
+top.p_if.PPI_A7                0        0 27260536           6926        0          0
+top.p_if.PPI_A8                0        0 27260536           6741        0          0
+top.u_ahb_sva.AHB_A1           0        0 10904286            124        0          0
+top.u_ahb_sva.AHB_A2           0        0 10904286            376        0          0
+top.u_ahb_sva.AHB_A3           0        0 10904286            297        0          0
+top.u_ahb_sva.AHB_A4           0        0 10904286             79        0          0
+top.u_ahb_sva.AHB_A5           0        0 10904286            376        0          0
+top.u_ahb_sva.AHB_A6           0        0 10904286       10904252        0          0
+top.u_ahb_sva.AHB_A7           0        0 10904286            376        0          0
+top.u_ahb_sva.AHB_A8           0        0 10904286             34        0          0
+
+-------------------------------------------------------------------------------
+
+Detail Report for Cover Properties
+
+Cover Properties Matches:
+         COVER PROPERTIES         CATEGORY SEVERITY ATTEMPTS MATCHES INCOMPLETE
+top.C_LINE_CLOSED                        0        0 27260536    6926          0
+top.C_PACKET_DONE                        0        0 27260536    6926          0
+top.d_if.C_DC_BLACK                      0        0 10904286      68          0
+top.d_if.C_DC_FRAME                      0        0 10904286      82          0
+top.d_if.C_DC_LINE                       0        0 10904286    6926          0
+top.p_if.PPI_C1                          0        0 27260536     975          0
+top.p_if.PPI_C2                          0        0 27260536    7836          0
+top.p_if.PPI_C3                          0        0 27260536     559          0
+top.p_if.PPI_C4                          0        0 27260536 8134116          0
+top.p_if.PPI_C5                          0        0 27260536    6738          0
+top.p_if.PPI_C6                          0        0 27260536       3          0
+top.u_ahb_sva.C_AHB_BACK_TO_BACK         0        0 10904286     252          0
+top.u_ahb_sva.C_AHB_READ                 0        0 10904286      79          0
+top.u_ahb_sva.C_AHB_WRITE                0        0 10904286     297          0
+top.u_ahb_sva.C_AHB_WRITE_THEN_RD        0        0 10904286       4          0
+
+

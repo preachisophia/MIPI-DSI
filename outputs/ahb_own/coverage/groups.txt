@@ -1,0 +1,16 @@
+Testbench Group List
+
+Total Groups Coverage Summary 
+SCORE  WEIGHT 
+100.00 1      
+
+
+Total groups in report: 5
+-------------------------------------------------------------------------------
+SCORE  WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                  
+100.00 1      100    1        0            64           64                    mipi_pkg::sb::pkt_cg  
+100.00 1      100    1        0            64           64                    mipi_pkg::sb::lane_cg 
+100.00 1      100    1        0            64           64                    mipi_pkg::sb::line_cg 
+100.00 1      100    1        0            64           64                    mipi_pkg::sb::pix_cg  
+100.00 1      100    1        0            64           64                    mipi_pkg::sb::tx_cg   
+

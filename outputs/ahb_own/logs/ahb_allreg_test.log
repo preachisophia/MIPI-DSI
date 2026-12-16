@@ -1,0 +1,351 @@
+Command: /home/sophia/MIPI-DSI-v2/VERIFY/bin/./simv +UVM_TESTNAME=ahb_allreg_test +ntb_random_seed_automatic +UVM_NO_RELNOTES +print_uvm_hier +UVM_VERBOSITY=UVM_MEDIUM +ENABLE_DUMP -cm line+cond+branch+fsm+assert -cm_name ahb_allreg_test_random -l ./logs/ahb_allreg_test.log -cm_dir ./mipi_cov.vdb
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP2_Full64; Runtime version R-2020.12-SP2_Full64;  Dec 16 11:53 2026
+NOTE: automatic random seed used: 2771971052
+UVM_INFO @ 0: reporter [RNTST] Running test ahb_allreg_test...
+*Verdi* Loading libsscore_vcs202012.so
+FSDB Dumper for VCS, Release Verdi_R-2020.12-SP2, Linux x86_64/64bit, 05/23/2021
+(C) 1996 - 2021 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file './mydump.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : End of traversing.
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+------------------------------------------------------------------
+Name                       Type                        Size  Value
+------------------------------------------------------------------
+uvm_test_top               ahb_allreg_test             -     @354 
+  e_h                      env                         -     @384 
+    ahb_agth               ahb_agent                   -     @406 
+      ahb_drvh             ahb_driver                  -     @590 
+        rsp_port           uvm_analysis_port           -     @609 
+        seq_item_port      uvm_seq_item_pull_port      -     @599 
+      ahb_monh             ahb_monitor                 -     @444 
+        ahb_port           uvm_analysis_port           -     @620 
+      ahb_sqrh             ahb_seqr                    -     @453 
+        rsp_export         uvm_analysis_export         -     @462 
+        seq_item_export    uvm_seq_item_pull_imp       -     @580 
+        arbitration_queue  array                       0     -    
+        lock_queue         array                       0     -    
+        num_last_reqs      integral                    32    'd1  
+        num_last_rsps      integral                    32    'd1  
+    dc_agth                dc_agent                    -     @415 
+      dc_drvh              dc_driver                   -     @788 
+        rsp_port           uvm_analysis_port           -     @807 
+        seq_item_port      uvm_seq_item_pull_port      -     @797 
+      dc_monh              dc_monitor                  -     @642 
+        dc_port            uvm_analysis_port           -     @818 
+      dc_sqrh              dc_seqr                     -     @651 
+        rsp_export         uvm_analysis_export         -     @660 
+        seq_item_export    uvm_seq_item_pull_imp       -     @778 
+        arbitration_queue  array                       0     -    
+        lock_queue         array                       0     -    
+        num_last_reqs      integral                    32    'd1  
+        num_last_rsps      integral                    32    'd1  
+    ppi_agth               ppi_agent                   -     @424 
+      ppi_monh             ppi_monitor                 -     @840 
+        ppi_port           uvm_analysis_port           -     @849 
+    sb_h                   sb                          -     @433 
+      dc_fifo              uvm_tlm_analysis_fifo #(T)  -     @860 
+        analysis_export    uvm_analysis_imp            -     @909 
+        get_ap             uvm_analysis_port           -     @899 
+        get_peek_export    uvm_get_peek_imp            -     @879 
+        put_ap             uvm_analysis_port           -     @889 
+        put_export         uvm_put_imp                 -     @869 
+      ppi_fifo             uvm_tlm_analysis_fifo #(T)  -     @919 
+        analysis_export    uvm_analysis_imp            -     @968 
+        get_ap             uvm_analysis_port           -     @958 
+        get_peek_export    uvm_get_peek_imp            -     @938 
+        put_ap             uvm_analysis_port           -     @948 
+        put_export         uvm_put_imp                 -     @928 
+------------------------------------------------------------------
+
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 45: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000000 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 45: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000000 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 75: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000004 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 75: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000004 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 105: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000008 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 105: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000008 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 135: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000000c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 135: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 4000000c = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 165: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000010 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 165: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000010 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 195: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000014 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 195: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000014 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 225: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000018 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 225: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000018 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 255: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000001c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 255: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 4000001c = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 285: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000020 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 285: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000020 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 315: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000024 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 315: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000024 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 345: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000028 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 345: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000028 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 375: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000002c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 375: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 4000002c = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 405: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000030 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 405: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] reset value: register 40000030 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 435: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000000 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 465: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000004 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 495: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000008 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 525: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000000c data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 555: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000010 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 585: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000014 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 615: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000018 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 645: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000001c data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 675: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000020 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 705: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000024 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 735: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000028 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 765: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000002c data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 795: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000000 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 795: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000000 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 825: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000004 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 825: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000004 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 855: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000008 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 855: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000008 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 885: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000000c data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 885: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 4000000c = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 915: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000010 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 915: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000010 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 945: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000014 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 945: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000014 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 975: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000018 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 975: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000018 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1005: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000001c data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1005: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 4000001c = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1035: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000020 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1035: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000020 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1065: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000024 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1065: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000024 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1095: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000028 data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1095: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 40000028 = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1125: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000002c data=ffffffff resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1125: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 0: register 4000002c = ffffffff
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1155: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000000 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1185: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000004 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1215: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000008 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1245: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000000c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1275: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000010 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1305: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000014 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1335: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000018 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1365: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000001c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1395: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000020 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1425: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000024 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1455: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000028 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1485: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000002c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1515: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000000 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1515: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000000 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1545: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000004 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1545: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000004 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1575: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000008 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1575: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000008 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1605: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000000c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1605: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 4000000c = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1635: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000010 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1635: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000010 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1665: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000014 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1665: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000014 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1695: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000018 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1695: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000018 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1725: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000001c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1725: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 4000001c = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1755: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000020 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1755: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000020 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1785: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000024 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1785: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000024 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1815: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000028 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1815: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 40000028 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1845: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000002c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 1845: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 1: register 4000002c = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1875: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000000 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1905: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000004 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1935: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000008 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1965: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000000c data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 1995: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000010 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2025: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000014 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2055: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000018 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2085: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000001c data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2115: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000020 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2145: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000024 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2175: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000028 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2205: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000002c data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2235: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000000 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2235: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000000 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2265: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000004 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2265: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000004 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2295: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000008 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2295: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000008 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2325: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000000c data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2325: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 4000000c = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2355: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000010 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2355: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000010 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2385: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000014 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2385: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000014 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2415: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000018 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2415: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000018 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2445: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000001c data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2445: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 4000001c = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2475: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000020 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2475: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000020 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2505: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000024 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2505: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000024 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2535: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000028 data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2535: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 40000028 = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2565: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000002c data=a5a5a5a5 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2565: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 2: register 4000002c = a5a5a5a5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2595: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000000 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2625: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000004 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2655: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000008 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2685: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000000c data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2715: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000010 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2745: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000014 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2775: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000018 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2805: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000001c data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2835: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000020 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2865: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000024 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2895: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000028 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2925: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000002c data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2955: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000000 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2955: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000000 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 2985: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000004 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 2985: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000004 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3015: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000008 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3015: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000008 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3045: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000000c data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3045: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 4000000c = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3075: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000010 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3075: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000010 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3105: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000014 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3105: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000014 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3135: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000018 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3135: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000018 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3165: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000001c data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3165: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 4000001c = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3195: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000020 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3195: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000020 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3225: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000024 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3225: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000024 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3255: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000028 data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3255: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 40000028 = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3285: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000002c data=5a5a5a5a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3285: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 3: register 4000002c = 5a5a5a5a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3315: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000000 data=6b07e03d resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3345: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000004 data=7ef268ec resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3375: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000008 data=5abd548a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3405: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000000c data=e607627a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3435: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000010 data=cadb14d9 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3465: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000014 data=ac321b36 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3495: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000018 data=b0c641f7 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3525: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000001c data=89ee6c03 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3555: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000020 data=5d483929 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3585: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000024 data=b442a5f0 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3615: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000028 data=9ff89995 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3645: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000002c data=d28b0c08 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3675: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000000 data=6b07e03d resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3675: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000000 = 6b07e03d
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3705: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000004 data=7ef268ec resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3705: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000004 = 7ef268ec
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3735: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000008 data=5abd548a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3735: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000008 = 5abd548a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3765: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000000c data=e607627a resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3765: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 4000000c = e607627a
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3795: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000010 data=cadb14d9 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3795: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000010 = cadb14d9
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3825: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000014 data=ac321b36 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3825: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000014 = ac321b36
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3855: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000018 data=b0c641f7 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3855: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000018 = b0c641f7
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3885: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000001c data=89ee6c03 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3885: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 4000001c = 89ee6c03
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3915: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000020 data=5d483929 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3915: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000020 = 5d483929
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3945: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000024 data=b442a5f0 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3945: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000024 = b442a5f0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 3975: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000028 data=9ff89995 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 3975: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 40000028 = 9ff89995
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4005: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=4000002c data=d28b0c08 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 4005: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] pattern 4: register 4000002c = d28b0c08
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4035: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000030 data=deadbeef resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4065: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000000 data=6b07e03d resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 4065: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] after write to read-only register: register 40000000 = 6b07e03d
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4095: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON]  READ addr=40000030 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(325) @ 4095: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_REG] read-only rd_cmd_err: register 40000030 = 00000000
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4125: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000000 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4155: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000004 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4185: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000008 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4215: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000000c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4245: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000010 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4275: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000014 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4305: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000018 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4335: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000001c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4365: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000020 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4395: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000024 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4425: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000028 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 4455: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000002c data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 4455: uvm_test_top.e_h.sb_h [SB_DRAIN] all 0 lines compared
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 4555: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(76) @ 4555: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] AHB transfers observed: 148
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_monitor.sv(97) @ 4555: uvm_test_top.e_h.dc_agth.dc_monh [DC_MON] video lines observed: 0
+
+========================================
+           SCOREBOARD REPORT              
+========================================
+DC Lines               : 0
+PPI Beats              : 0
+Transmissions          : 0
+Long Packets           : 0
+Short Packets          : 0
+ECC Checks             : 0
+CRC Checks             : 0
+Matched Pixels         : 0
+Mismatched Pixels      : 0
+Pending DC Lines       : 0
+----------------------------------------
+LANE COVERAGE          : 0.00%
+TRANSMISSION COVERAGE  : 0.00%
+PACKET COVERAGE        : 0.00%
+LINE COVERAGE          : 0.00%
+PIXEL COVERAGE         : 0.00%
+========================================
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_server.svh(901) @ 4555: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  229
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[AHB_MON]   149
+[AHB_REG]    75
+[DC_MON]     1
+[RNTST]     1
+[SB_DRAIN]     1
+[TEST_DONE]     1
+[UVMTOP]     1
+
+$finish called from file "/tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time                 4555
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/top.sv", 168: top.C_LINE_CLOSED, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/top.sv", 169: top.C_PACKET_DONE, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 62: top.u_ahb_sva.C_AHB_WRITE, 455 attempts, 73 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 63: top.u_ahb_sva.C_AHB_READ, 455 attempts, 75 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 50: top.p_if.PPI_C1, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 51: top.p_if.PPI_C2, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 52: top.p_if.PPI_C3, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 53: top.p_if.PPI_C4, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 55: top.p_if.PPI_C5, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 56: top.p_if.PPI_C6, 1132 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 58: top.d_if.C_DC_FRAME, 455 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 59: top.d_if.C_DC_LINE, 455 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 60: top.d_if.C_DC_BLACK, 455 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 4555 ns
+CPU Time:      0.740 seconds;       Data structure size:   1.0Mb
+Wed Dec 16 11:53:45 2026

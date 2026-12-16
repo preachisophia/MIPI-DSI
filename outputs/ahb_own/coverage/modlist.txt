@@ -1,0 +1,22 @@
+Design Module List
+
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   FSM    BRANCH ASSERT 
+ 87.37  99.47  55.56 --      94.44 100.00 
+
+
+Total modules in report: 11
+-------------------------------------------------------------------------------
+SCORE  LINE   COND   FSM    BRANCH ASSERT NAME         
+ 75.00 100.00  25.00 --     100.00 --     packetizer   
+ 82.07  98.11  54.55 --      93.55 --     dsi          
+ 93.33 100.00 100.00 --      80.00 --     line_fifo    
+100.00 --     --     --     --     100.00 dc_if        
+100.00 100.00 --     --     100.00 --     lane_manager 
+100.00 100.00 --     --     100.00 --     dsi_clk_gen  
+100.00 100.00 --     --     100.00 --     crc_gen      
+100.00 --     --     --     --     100.00 ppi_if       
+100.00 100.00 --     --     100.00 --     ecc_gen      
+100.00 --     --     --     --     100.00 top          
+100.00 --     --     --     --     100.00 mipi_ahb_sva 
+

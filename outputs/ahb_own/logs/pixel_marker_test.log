@@ -1,0 +1,263 @@
+Command: /home/sophia/MIPI-DSI-v2/VERIFY/bin/./simv +UVM_TESTNAME=pixel_marker_test +ntb_random_seed_automatic +UVM_NO_RELNOTES +print_uvm_hier +UVM_VERBOSITY=UVM_MEDIUM +ENABLE_DUMP -cm line+cond+branch+fsm+assert -cm_name pixel_marker_test_random -l ./logs/pixel_marker_test.log -cm_dir ./mipi_cov.vdb
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP2_Full64; Runtime version R-2020.12-SP2_Full64;  Dec 16 11:53 2026
+NOTE: automatic random seed used: 1185554972
+UVM_INFO @ 0: reporter [RNTST] Running test pixel_marker_test...
+*Verdi* Loading libsscore_vcs202012.so
+FSDB Dumper for VCS, Release Verdi_R-2020.12-SP2, Linux x86_64/64bit, 05/23/2021
+(C) 1996 - 2021 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file './mydump.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : End of traversing.
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+------------------------------------------------------------------
+Name                       Type                        Size  Value
+------------------------------------------------------------------
+uvm_test_top               pixel_marker_test           -     @354 
+  e_h                      env                         -     @384 
+    ahb_agth               ahb_agent                   -     @412 
+      ahb_drvh             ahb_driver                  -     @596 
+        rsp_port           uvm_analysis_port           -     @615 
+        seq_item_port      uvm_seq_item_pull_port      -     @605 
+      ahb_monh             ahb_monitor                 -     @450 
+        ahb_port           uvm_analysis_port           -     @626 
+      ahb_sqrh             ahb_seqr                    -     @459 
+        rsp_export         uvm_analysis_export         -     @468 
+        seq_item_export    uvm_seq_item_pull_imp       -     @586 
+        arbitration_queue  array                       0     -    
+        lock_queue         array                       0     -    
+        num_last_reqs      integral                    32    'd1  
+        num_last_rsps      integral                    32    'd1  
+    dc_agth                dc_agent                    -     @421 
+      dc_drvh              dc_driver                   -     @794 
+        rsp_port           uvm_analysis_port           -     @813 
+        seq_item_port      uvm_seq_item_pull_port      -     @803 
+      dc_monh              dc_monitor                  -     @648 
+        dc_port            uvm_analysis_port           -     @824 
+      dc_sqrh              dc_seqr                     -     @657 
+        rsp_export         uvm_analysis_export         -     @666 
+        seq_item_export    uvm_seq_item_pull_imp       -     @784 
+        arbitration_queue  array                       0     -    
+        lock_queue         array                       0     -    
+        num_last_reqs      integral                    32    'd1  
+        num_last_rsps      integral                    32    'd1  
+    ppi_agth               ppi_agent                   -     @430 
+      ppi_monh             ppi_monitor                 -     @846 
+        ppi_port           uvm_analysis_port           -     @855 
+    sb_h                   sb                          -     @439 
+      dc_fifo              uvm_tlm_analysis_fifo #(T)  -     @866 
+        analysis_export    uvm_analysis_imp            -     @915 
+        get_ap             uvm_analysis_port           -     @905 
+        get_peek_export    uvm_get_peek_imp            -     @885 
+        put_ap             uvm_analysis_port           -     @895 
+        put_export         uvm_put_imp                 -     @875 
+      ppi_fifo             uvm_tlm_analysis_fifo #(T)  -     @925 
+        analysis_export    uvm_analysis_imp            -     @974 
+        get_ap             uvm_analysis_port           -     @964 
+        get_peek_export    uvm_get_peek_imp            -     @944 
+        put_ap             uvm_analysis_port           -     @954 
+        put_export         uvm_put_imp                 -     @934 
+------------------------------------------------------------------
+
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 45: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000000 data=00000000 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 75: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000004 data=0000007c resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 105: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000008 data=0000003c resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 135: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=4000000c data=00000003 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(50) @ 165: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] WRITE addr=40000010 data=00000002 resp=0
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 165: uvm_test_top.e_h.ahb_agth.ahb_sqrh@@ahb_sqsh [AHB_SETUP] DUT programmed: DI=3e WC=30 lanes=4
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = aaffaa
+pixel_data[1] = ccffdd
+pixel_data[2] = aaffaa
+pixel_data[3] = ffbbaa
+pixel_data[4] = ffbbaa
+pixel_data[5] = aaffaa
+pixel_data[6] = ffbbaa
+pixel_data[7] = ddccbb
+pixel_data[8] = aaaaaa
+pixel_data[9] = ffbbaa
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 643: uvm_test_top.e_h.sb_h [SB_MATCH] frame 0 line 0: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[10] = ccffdd
+pixel_data[11] = ccffdd
+pixel_data[12] = ddccbb
+pixel_data[13] = ccffdd
+pixel_data[14] = ddccbb
+pixel_data[15] = aaaaaa
+pixel_data[16] = ccffdd
+pixel_data[17] = aaffaa
+pixel_data[18] = aaaaaa
+pixel_data[19] = ffbbaa
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 951: uvm_test_top.e_h.sb_h [SB_MATCH] frame 0 line 1: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 2
+pixel_data[20] = ff00aa
+pixel_data[21] = ccffdd
+pixel_data[22] = aaffaa
+pixel_data[23] = ffbbaa
+pixel_data[24] = aaaaaa
+pixel_data[25] = ddccbb
+pixel_data[26] = ffbbaa
+pixel_data[27] = ccffdd
+pixel_data[28] = aaffaa
+pixel_data[29] = aaaaaa
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 1263: uvm_test_top.e_h.sb_h [SB_MATCH] frame 0 line 2: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = aaffaa
+pixel_data[1] = ccffdd
+pixel_data[2] = aaffaa
+pixel_data[3] = ffbbaa
+pixel_data[4] = ffbbaa
+pixel_data[5] = aaffaa
+pixel_data[6] = ffbbaa
+pixel_data[7] = ddccbb
+pixel_data[8] = aaaaaa
+pixel_data[9] = ffbbaa
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 1731: uvm_test_top.e_h.sb_h [SB_MATCH] frame 1 line 0: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[10] = ccffdd
+pixel_data[11] = ccffdd
+pixel_data[12] = ddccbb
+pixel_data[13] = ccffdd
+pixel_data[14] = ddccbb
+pixel_data[15] = aaaaaa
+pixel_data[16] = ccffdd
+pixel_data[17] = aaffaa
+pixel_data[18] = aaaaaa
+pixel_data[19] = ffbbaa
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 2043: uvm_test_top.e_h.sb_h [SB_MATCH] frame 1 line 1: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 2
+pixel_data[20] = ff00aa
+pixel_data[21] = ccffdd
+pixel_data[22] = aaffaa
+pixel_data[23] = ffbbaa
+pixel_data[24] = aaaaaa
+pixel_data[25] = ddccbb
+pixel_data[26] = ffbbaa
+pixel_data[27] = ccffdd
+pixel_data[28] = aaffaa
+pixel_data[29] = aaaaaa
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_seqs.sv(508) @ 2345: uvm_test_top.e_h.dc_agth.dc_sqrh@@dc_sqsh [PIXEL_MARKER] frame with an AA byte in a line CRC found after 40 tries
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 2351: uvm_test_top.e_h.sb_h [SB_MATCH] frame 1 line 2: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = bbcc08
+pixel_data[1] = e1a5c5
+pixel_data[2] = 1eb973
+pixel_data[3] = 1d25c2
+pixel_data[4] = c7efff
+pixel_data[5] = 18f73d
+pixel_data[6] = 874717
+pixel_data[7] = e49f01
+pixel_data[8] = 1b488b
+pixel_data[9] = e920b6
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 2743: uvm_test_top.e_h.sb_h [SB_MATCH] frame 2 line 0: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[10] = a58dcb
+pixel_data[11] = 14182b
+pixel_data[12] = d776d6
+pixel_data[13] = 6a676c
+pixel_data[14] = abd9bd
+pixel_data[15] = eb3adb
+pixel_data[16] = 3e229a
+pixel_data[17] = 0e8803
+pixel_data[18] = bc6794
+pixel_data[19] = 03e812
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 3043: uvm_test_top.e_h.sb_h [SB_MATCH] frame 2 line 1: 10 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 2
+pixel_data[20] = 4ecad7
+pixel_data[21] = 2d0975
+pixel_data[22] = 3a9e85
+pixel_data[23] = 84546b
+pixel_data[24] = f87737
+pixel_data[25] = 5eac13
+pixel_data[26] = 68ce3c
+pixel_data[27] = 72dc1a
+pixel_data[28] = 3d877c
+pixel_data[29] = 4e7e04
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 3343: uvm_test_top.e_h.sb_h [SB_MATCH] frame 2 line 2: 10 pixels match, ECC and CRC ok
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 3435: uvm_test_top.e_h.sb_h [SB_DRAIN] all 9 lines compared
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 3535: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_monitor.sv(76) @ 3535: uvm_test_top.e_h.ahb_agth.ahb_monh [AHB_MON] AHB transfers observed: 5
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_monitor.sv(97) @ 3535: uvm_test_top.e_h.dc_agth.dc_monh [DC_MON] video lines observed: 9
+
+========================================
+           SCOREBOARD REPORT              
+========================================
+DC Lines               : 9
+PPI Beats              : 162
+Transmissions          : 9
+Long Packets           : 9
+Short Packets          : 36
+ECC Checks             : 9
+CRC Checks             : 9
+Matched Pixels         : 90
+Mismatched Pixels      : 0
+Pending DC Lines       : 0
+----------------------------------------
+LANE COVERAGE          : 20.83%
+TRANSMISSION COVERAGE  : 17.17%
+PACKET COVERAGE        : 100.00%
+LINE COVERAGE          : 66.67%
+PIXEL COVERAGE         : 77.78%
+========================================
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_server.svh(901) @ 3535: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   22
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[AHB_MON]     6
+[AHB_SETUP]     1
+[DC_MON]     1
+[PIXEL_MARKER]     1
+[RNTST]     1
+[SB_DRAIN]     1
+[SB_MATCH]     9
+[TEST_DONE]     1
+[UVMTOP]     1
+
+$finish called from file "/tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time                 3535
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/top.sv", 168: top.C_LINE_CLOSED, 877 attempts, 9 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/top.sv", 169: top.C_PACKET_DONE, 877 attempts, 9 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 62: top.u_ahb_sva.C_AHB_WRITE, 353 attempts, 5 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 63: top.u_ahb_sva.C_AHB_READ, 353 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 50: top.p_if.PPI_C1, 877 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 51: top.p_if.PPI_C2, 877 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 52: top.p_if.PPI_C3, 877 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 53: top.p_if.PPI_C4, 877 attempts, 162 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 55: top.p_if.PPI_C5, 877 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 56: top.p_if.PPI_C6, 877 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 58: top.d_if.C_DC_FRAME, 353 attempts, 3 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 59: top.d_if.C_DC_LINE, 353 attempts, 9 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 60: top.d_if.C_DC_BLACK, 353 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3535 ns
+CPU Time:      0.790 seconds;       Data structure size:   1.0Mb
+Wed Dec 16 11:53:45 2026

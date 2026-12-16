@@ -1,0 +1,570 @@
+Group : mipi_pkg::sb::pkt_cg
+
+===============================================================================
+Group : mipi_pkg::sb::pkt_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   mipi_pkg::sb::pkt_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 3        0         3       100.00  
+
+
+Variables for Group  mipi_pkg::sb::pkt_cg
+
+
+VARIABLE  EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+CP_MARKER 2        0         2       100.00  100  1      1        0                    
+CP_CRC_AA 1        0         1       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_MARKER
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for CP_MARKER
+
+
+Bins
+
+NAME COUNT AT LEAST 
+YES  6794  1        
+NO   132   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_CRC_AA
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 1        0         1       100.00  
+
+
+User Defined Bins for CP_CRC_AA
+
+
+Bins
+
+NAME COUNT AT LEAST 
+YES  67    1        
+
+
+Group : mipi_pkg::sb::lane_cg
+
+===============================================================================
+Group : mipi_pkg::sb::lane_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   mipi_pkg::sb::lane_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 8        0         8       100.00  
+Crosses   8        0         8       100.00  
+
+
+Variables for Group  mipi_pkg::sb::lane_cg
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+CP_EN    4        0         4       100.00  100  1      1        0                    
+CP_NL    4        0         4       100.00  100  1      1        0                    
+
+
+Crosses for Group  mipi_pkg::sb::lane_cg
+
+
+CROSS    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+CX_EN_NL 8        0         8       100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_EN
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for CP_EN
+
+
+Bins
+
+NAME COUNT   AT LEAST 
+L4   8134116 1        
+L3   559     1        
+L2   7836    1        
+L1   975     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_NL
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for CP_NL
+
+
+Bins
+
+NAME COUNT   AT LEAST 
+N4   8140854 1        
+N3   550     1        
+N2   1116    1        
+N1   966     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross CX_EN_NL
+
+
+Samples crossed: CP_EN CP_NL
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              8        0         8       100.00          
+Automatically Generated Cross Bins 8        0         8       100.00          
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for CX_EN_NL
+
+
+Bins
+
+CP_EN CP_NL COUNT   AT LEAST 
+L4    N4    8134116 1        
+L3    N4    9       1        
+L3    N3    550     1        
+L2    N4    6723    1        
+L2    N2    1113    1        
+L1    N4    6       1        
+L1    N2    3       1        
+L1    N1    966     1        
+
+
+User Defined Cross Bins for CX_EN_NL
+
+
+Excluded/Illegal bins
+
+NAME               COUNT STATUS   
+more_than_cfg      0     Excluded 
+three_lane_partial 0     Excluded 
+
+
+Group : mipi_pkg::sb::line_cg
+
+===============================================================================
+Group : mipi_pkg::sb::line_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   mipi_pkg::sb::line_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 11       0         11      100.00  
+
+
+Variables for Group  mipi_pkg::sb::line_cg
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+CP_VS    4        0         4       100.00  100  1      1        0                    
+CP_HS    4        0         4       100.00  100  1      1        0                    
+CP_FRAME 3        0         3       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_VS
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for CP_VS
+
+
+Bins
+
+NAME COUNT AT LEAST 
+MAX  6823  1        
+HIGH 36    1        
+LOW  64    1        
+MIN  3     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_HS
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for CP_HS
+
+
+Bins
+
+NAME COUNT AT LEAST 
+MAX  6826  1        
+HIGH 19    1        
+LOW  75    1        
+MIN  6     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_FRAME
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for CP_FRAME
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+LATER  63    1        
+SECOND 3434  1        
+FIRST  3429  1        
+
+
+Group : mipi_pkg::sb::pix_cg
+
+===============================================================================
+Group : mipi_pkg::sb::pix_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   mipi_pkg::sb::pix_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 9        0         9       100.00  
+
+
+Variables for Group  mipi_pkg::sb::pix_cg
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+CP_R     3        0         3       100.00  100  1      1        0                    
+CP_G     3        0         3       100.00  100  1      1        0                    
+CP_B     3        0         3       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_R
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for CP_R
+
+
+Bins
+
+NAME COUNT    AT LEAST 
+MAX  42039    1        
+MID  10669916 1        
+ZERO 42677    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_G
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for CP_G
+
+
+Bins
+
+NAME COUNT    AT LEAST 
+MAX  41883    1        
+MID  10671048 1        
+ZERO 41701    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_B
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for CP_B
+
+
+Bins
+
+NAME COUNT    AT LEAST 
+MAX  42330    1        
+MID  10670487 1        
+ZERO 41815    1        
+
+
+Group : mipi_pkg::sb::tx_cg
+
+===============================================================================
+Group : mipi_pkg::sb::tx_cg
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   mipi_pkg::sb::tx_cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 14       0         14      100.00  
+Crosses   23       0         23      100.00  
+
+
+Variables for Group  mipi_pkg::sb::tx_cg
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+CP_PIX   6        0         6       100.00  100  1      1        0                    
+CP_NL    4        0         4       100.00  100  1      1        0                    
+CP_LAST  4        0         4       100.00  100  1      1        0                    
+
+
+Crosses for Group  mipi_pkg::sb::tx_cg
+
+
+CROSS      EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+CX_PIX_NL  15       0         15      100.00  100  1      1        0                     
+CX_LAST_NL 8        0         8       100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_PIX
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for CP_PIX
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+FULL_HD 4320  1        
+HD      1440  1        
+VGA     960   1        
+CUSTOM  26    1        
+NORMAL  162   1        
+SMALL   18    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_NL
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for CP_NL
+
+
+Bins
+
+NAME COUNT AT LEAST 
+N4   6874  1        
+N3   15    1        
+N2   26    1        
+N1   11    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable CP_LAST
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for CP_LAST
+
+
+Bins
+
+NAME COUNT AT LEAST 
+K4   136   1        
+K3   24    1        
+K2   6746  1        
+K1   20    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross CX_PIX_NL
+
+
+Samples crossed: CP_PIX CP_NL
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              15       0         15      100.00          
+Automatically Generated Cross Bins 15       0         15      100.00          
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for CX_PIX_NL
+
+
+Bins
+
+CP_PIX  CP_NL COUNT AT LEAST 
+FULL_HD N4    4320  1        
+HD      N4    1440  1        
+VGA     N4    960   1        
+CUSTOM  N4    13    1        
+CUSTOM  N3    7     1        
+CUSTOM  N2    4     1        
+CUSTOM  N1    2     1        
+NORMAL  N4    132   1        
+NORMAL  N3    6     1        
+NORMAL  N2    18    1        
+NORMAL  N1    6     1        
+SMALL   N4    9     1        
+SMALL   N3    2     1        
+SMALL   N2    4     1        
+SMALL   N1    3     1        
+
+
+User Defined Cross Bins for CX_PIX_NL
+
+
+Excluded/Illegal bins
+
+NAME             COUNT STATUS   
+big_on_few_lanes 0     Excluded 
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross CX_LAST_NL
+
+
+Samples crossed: CP_LAST CP_NL
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              8        0         8       100.00          
+Automatically Generated Cross Bins 8        0         8       100.00          
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for CX_LAST_NL
+
+
+Bins
+
+CP_LAST CP_NL COUNT AT LEAST 
+K4      N4    136   1        
+K3      N4    9     1        
+K3      N3    15    1        
+K2      N4    6723  1        
+K2      N2    23    1        
+K1      N4    6     1        
+K1      N2    3     1        
+K1      N1    11    1        
+
+
+User Defined Cross Bins for CX_LAST_NL
+
+
+Excluded/Illegal bins
+
+NAME       COUNT STATUS   
+impossible 0     Excluded 
+
+

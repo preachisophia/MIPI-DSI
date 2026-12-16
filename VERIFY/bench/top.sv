@@ -10,6 +10,8 @@
 `include "svt_ahb_port_defines.svi"
 `endif
 
+`include "mipi_ahb_sva.sv"
+
 module top;
 
 import uvm_pkg::*;
@@ -127,153 +129,43 @@ if($test$plusargs("ENABLE_DUMP"))
     `endif
  end
 end
+assign d_if.rstn = hrstn;
 
+//===============================================================================
+// ASSERTIONS
+//===============================================================================
+// AHB protocol: one checker on the DUT's own AHB ports, so it checks the bus with
+// either master (Synopsys VIP or own agent). DC rules live in dc_if, lane rules in
+// ppi_if. The checks below need DUT internals (white box).
 
-/*
+mipi_ahb_sva u_ahb_sva (
+  .hclk   (h_clk),
+  .hresetn(hrstn),
+  .htrans (DUT.htrans),
+  .haddr  (DUT.haddr),
+  .hwrite (DUT.hwrite),
+  .hsize  (DUT.hsize),
+  .hburst (DUT.hburst),
+  .hwdata (DUT.hwdata),
+  .hrdata (DUT.hrdata),
+  .hready (DUT.hready),
+  .hresp  (DUT.hresp));
 
-
-property p_first_transfer_nonseq;
-  @(posedge h_clk) disable iff (!hrstn)
-  (h_if.master_if[0].htrans == 2'b00) |-> ##[1:$](h_if.master_if[0].htrans == 2'b10);
+// every closed video line (line_fifo raises fifo_done) is packed into a packet
+property p_line_to_packet;
+  @(posedge p_if.d_clk) $rose(DUT.fifo_done) |-> ##[1:64] DUT.packet_done;
 endproperty
+A_LINE_TO_PACKET : assert property(p_line_to_packet)
+  else $error("DUT: line closed (fifo_done) but no packet_done within 64 dsi_clk cycles");
 
-AHB_A1:assert property(p_first_transfer_nonseq)
-  else 
-$error("AHB ERROR: First transfer must start with NONSEQ");
-
-property p_busy_followed_by_seq;
-  @(posedge h_clk) disable iff (!hrstn)
-  (h_if.master_if[0].htrans == 2'b01) |=> (h_if.master_if[0].htrans == 2'b11);
+// packet_done is a single-cycle pulse
+property p_packet_done_pulse;
+  @(posedge p_if.d_clk) DUT.packet_done |=> !DUT.packet_done;
 endproperty
+A_PACKET_DONE_PULSE : assert property(p_packet_done_pulse)
+  else $error("DUT: packet_done high for more than one dsi_clk cycle");
 
-AHB_A2:assert property(p_busy_followed_by_seq)
-  else 
-$error("AHB ERROR: BUSY must be followed by SEQ");
+C_LINE_CLOSED : cover property(@(posedge p_if.d_clk) $rose(DUT.fifo_done));
+C_PACKET_DONE : cover property(@(posedge p_if.d_clk) DUT.packet_done);
 
-property p_ahb_htrans_valid;
-  @(posedge h_clk)  disable iff (!hrstn)
-  (h_if.master_if[0].htrans inside {2'b10, 2'b11}) |-> !$isunknown(h_if.master_if[0].htrans);
-endproperty
-
-AHB_A3:assert property(p_ahb_htrans_valid)
-  else 
-$error("AHB ERROR: HTRANS contains X/Z");
-
-property p_ahb_control_stable;
-  @(posedge h_clk)  disable iff (!hrstn)
-  (!h_if.hready_bus && (h_if.master_if[0].htrans inside {2'b10, 2'b11})) |=> $stable(h_if.master_if[0].haddr)  &&
-      $stable(h_if.master_if[0].hwrite) &&
-      $stable(h_if.master_if[0].hsize)  &&
-      $stable(h_if.master_if[0].hburst) &&
-      $stable(h_if.master_if[0].htrans);
-endproperty
-
-AHB_A4:assert property(p_ahb_control_stable)
-  else 
-$error("AHB ERROR: Address/control changed while HREADY=0");
-
-property p_ahb_resp_stable;
-  @(posedge h_clk) disable iff (!hrstn)
-  (!h_if.hready_bus) |-> $stable(h_if.master_if[0].hresp_bus);
-endproperty
-
-AHB_A5:assert property(p_ahb_resp_stable)
-  else 
-$error("AHB ERROR: RESP stable while HREADY=0");
-
-property p_ahb_wdata_stable;
-  @(posedge h_clk) disable iff (!hrstn)
-  (!h_if.hready_bus && h_if.master_if[0].hwrite && (h_if.master_if[0].htrans inside {2'b10, 2'b11}))
-  |=> $stable(h_if.master_if[0].hwdata);
-endproperty
-
-AHB_A6:assert property(p_ahb_wdata_stable)
-  else 
-$error("AHB ERROR: HWDATA changed while HREADY=0");
-
-property p_ahb_rdata_stable;
-  @(posedge h_clk) disable iff (!hrstn)
-  (!h_if.hready_bus && !h_if.master_if[0].hwrite && (h_if.master_if[0].htrans inside {2'b10, 2'b11}))
-  |=> $stable(h_if.hrdata_bus);
-endproperty
-
-AHB_A7:assert property(p_ahb_rdata_stable)
-  else
-$error("AHB ERROR: HRDATA changed while HREADY=0");
-
-property p_ahb_word_alignment;
-  @(posedge h_clk) disable iff (!hrstn)
-  ((h_if.master_if[0].htrans inside {2'b10, 2'b11}) &&  h_if.master_if[0].hsize == 3'b010)
-  |-> (h_if.master_if[0].haddr[1:0] == 2'b00);
-endproperty
-
-AHB_A8:assert property(p_ahb_word_alignment)
-  else 
-$error("AHB ERROR: 32-bit transfer is not 4-byte aligned");
-
-property p_ahb_address_valid;
-  @(posedge h_clk) disable iff (!hrstn)
-  (h_if.master_if[0].htrans inside {2'b10, 2'b11}) |-> !$isunknown(h_if.master_if[0].haddr);
-endproperty
-
-AHB_A9:assert property(p_ahb_address_valid)
-  else 
-$error("AHB ERROR: HADDR contains X/Z");
-
-// Maximum 16 wait cycles in this example.
-property p_ahb_ready_eventually;
-  @(posedge h_clk) disable iff (!hrstn)
-  ((h_if.master_if[0].htrans inside {2'b10, 2'b11}) && !h_if.hready_bus)
-  |-> ##[1:16] h_if.hready_bus;
-endproperty
-
-AHB_A10:assert property(p_ahb_ready_eventually)
-  else 
-$error("AHB ERROR: HREADY remained LOW for too long");
-
-property p_ahb_reset_idle;
-  @(posedge h_clk)
-  !hrstn |-> (h_if.master_if[0].htrans == 2'b00);
-endproperty
-
-AHB_A11:assert property(p_ahb_reset_idle)
-  else 
-$error("AHB ERROR: HTRANS is not IDLE during reset");
-
-property p_dcpix_stable;
-@(posedge h_clk) disable iff(hrstn)
-d_if.data_valid |-> d_if.pixel_data!=0;
-endproperty
-
-DC_A1:assert property(p_dcpix_stable)
-  else 
-$error("DC ERROR: while DATA_VALID is assert PIXEL_DATA is 0");
-
-property p_vsyncaftrhsync;
-@(posedge h_clk) disable iff(hrstn)
-d_if.vsync |=> ##[1:$]d_if.hsync;
-endproperty
-
-DC_A2:assert property(p_vsyncaftrhsync)
-  else 
-$error("DC ERROR: while VSYNC is assert after HSYNC is not asserted");
-
-
-C1:cover property(p_first_transfer_nonseq);
-C2:cover property(p_busy_followed_by_seq);
-C3:cover property(p_ahb_htrans_valid);
-C4:cover property(p_ahb_control_stable);
-C5:cover property(p_ahb_resp_stable);
-C6:cover property(p_ahb_wdata_stable);
-C7:cover property(p_ahb_rdata_stable);
-C8:cover property(p_ahb_word_alignment);
-C9:cover property(p_ahb_address_valid);
-C10:cover property(p_ahb_ready_eventually);
-C11:cover property(p_ahb_reset_idle);
-C12:cover property(p_dcpix_stable);
-C13:cover property(p_vsyncaftrhsync);
-
-*/
 endmodule
-
-

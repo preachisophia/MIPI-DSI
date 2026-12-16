@@ -17,6 +17,8 @@ import svt_amba_common_uvm_pkg::*;
 `include "dc_cfg.sv"
 `include "ppi_cfg.sv"
 `include "env_cfg.sv"
+`include "dsi_cfg.sv"
+`include "dsi_ref.sv"
 
 `ifdef MIPI_OWN_AHB
 //OWN AHB AGENT (make AHB=own)

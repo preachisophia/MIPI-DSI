@@ -1,0 +1,46 @@
+Tests
+
+Total Coverage Summary 
+SCORE  LINE   COND   FSM    BRANCH ASSERT GROUP  
+ 91.48 100.00  61.11 --      96.30 100.00 100.00 
+
+
+Total tests in report: 35
+-------------------------------------------------------------------------------
+Data from the following tests was used to generate this report
+mipi_cov/mipi_test_random           
+mipi_cov/lane_0_test_random         
+mipi_cov/lane_1_test_random         
+mipi_cov/lane_2_test_random         
+mipi_cov/lane_3_test_random         
+mipi_cov/dsi_frame5_test_random     
+mipi_cov/frame_10_test_random       
+mipi_cov/vsync_random_test_random   
+mipi_cov/vsync_5_test_random        
+mipi_cov/vsync_10_test_random       
+mipi_cov/pixel_random_test_random   
+mipi_cov/pixel_white_test_random    
+mipi_cov/pixel_black_test_random    
+mipi_cov/pixel_red_test_random      
+mipi_cov/pixel_green_test_random    
+mipi_cov/pixel_blue_test_random     
+mipi_cov/pixel_low_test_random      
+mipi_cov/pixel_high_test_random     
+mipi_cov/resol_random_test_random   
+mipi_cov/resol_normal_test_random   
+mipi_cov/resol_hd_test_random       
+mipi_cov/resol_fullhd_test_random   
+mipi_cov/resol_vga_test_random      
+mipi_cov/ahb_payloadreg_test_random 
+mipi_cov/ahb_dsicmdreg_test_random  
+mipi_cov/ahb_dsilngreg_test_random  
+mipi_cov/ahb_ctrl0reg_test_random   
+mipi_cov/ahb_allreg_test_random     
+mipi_cov/pixel_marker_test_random   
+mipi_cov/lane1_sweep_test_random    
+mipi_cov/lane2_sweep_test_random    
+mipi_cov/lane3_sweep_test_random    
+mipi_cov/lane4_sweep_test_random    
+mipi_cov/sync_sweep_test_random     
+mipi_cov/random_stream_test_random  
+

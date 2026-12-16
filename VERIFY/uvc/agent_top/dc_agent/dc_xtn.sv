@@ -9,8 +9,15 @@ logic 	     data_valid;
 logic 	     hsync;
 logic        vsync;
 
-typedef enum{HD,VGA,FULL_HD,NORMAL}format;
+// CUSTOM: any small line length, used to hit every last-beat lane pattern
+typedef enum{HD,VGA,FULL_HD,NORMAL,CUSTOM}format;
 rand format resol;
+
+// filled by dc_monitor (one transaction per video line)
+int frame_no;    // frame the line belongs to (counted from the first VSYNC)
+int line_no;     // line number inside the frame
+int vs_width;    // width of the last VSYNC pulse in pclk cycles
+int hs_width;    // width of the last HSYNC pulse in pclk cycles
 
 int vbp;
 int vfp;
@@ -43,7 +50,20 @@ constraint c_resolution
   (resol == VGA)     -> (no_of_pixels == 640  && no_of_lines == 480);
   (resol == FULL_HD) -> (no_of_pixels == 1920 && no_of_lines == 1080);
   (resol == NORMAL)  -> (no_of_pixels == 10   && no_of_lines == 3);
+  (resol == CUSTOM)  -> (no_of_pixels inside {[1:64]} && no_of_lines inside {[1:8]});
 }
+
+// mostly small frames when a sequence does not pick the resolution itself
+constraint c_resol_dist {resol dist {NORMAL:=5, CUSTOM:=3, VGA:=1, HD:=1, FULL_HD:=1};}
+
+// the word count (3 bytes per RGB888 pixel) must fit the 16-bit WC field
+constraint c_wc_fits {no_of_pixels > 0; no_of_pixels*3 <= 65535;}
+
+// frames per stream; the driver loops no_of_frames times
+constraint c_frames {no_of_frames inside {[1:10]};}
+
+// solve the frame shape first so the large pixel array is sized before it is filled
+constraint c_order {solve resol before no_of_pixels, no_of_lines;}
 
 constraint c_pixel_data_size{pixel_data.size() == no_of_pixels*no_of_lines;}
 
@@ -65,7 +85,10 @@ begin
     htotal = 25;
    
 end 
-    hbp = hbe-h_sync_cycles;//5
+    // back porch after HSYNC: the driver only drives HSYNC low inside the back porch,
+    // so it must be at least 1 cycle (with h_sync_cycles = 10, hbe - h_sync_cycles = 0
+    // left HSYNC high through the whole line; caught by DC_A3)
+    hbp = (hbe > h_sync_cycles) ? hbe-h_sync_cycles : 1;
     hfp = htotal-hbs;//5
     hactive = htotal-(hbe+hfp);
 

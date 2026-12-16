@@ -36,7 +36,7 @@ ahb_cfg=svt_ahb_system_configuration::type_id::create("ahb_cfg");//OBJECT creati
     /** Create port configurations */
     ahb_cfg.create_sub_cfgs(1,0);
 
-    ahb_cfg.master_cfg[0].transaction_coverage_enable = 1;
+    ahb_cfg.master_cfg[0].transaction_coverage_enable = 0;  // VIP AHB coverage includes bursts/sizes this register-only slave never uses; AHB is checked by mipi_ahb_sva
 
     ahb_cfg.master_cfg[0].is_active = 1;
 

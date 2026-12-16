@@ -1,0 +1,26 @@
+Design Hierarchy
+
+
+----------------
+SCORE  LINE   COND   FSM    BRANCH ASSERT     
+ 89.35 100.00  61.11 --      96.30 100.00 top 
+  
+  ----------------
+  SCORE  LINE   COND   FSM    BRANCH ASSERT     
+   85.80 100.00  61.11 --      96.30 --     DUT 
+    
+    ----------------
+    SCORE  LINE   COND   FSM    BRANCH ASSERT             
+    100.00 100.00 --     --     100.00 --     gen_crc     
+    100.00 100.00 --     --     100.00 --     gen_dsi_clk 
+    100.00 100.00 --     --     100.00 --     gen_ecc     
+     93.33 100.00 100.00 --      80.00 --     gen_payload 
+    100.00 100.00 --     --     100.00 --     lane_manage 
+     75.00 100.00  25.00 --     100.00 --     packet      
+  
+  ----------------
+  SCORE  LINE   COND   FSM    BRANCH ASSERT           
+  100.00 --     --     --     --     100.00 d_if      
+  100.00 --     --     --     --     100.00 p_if      
+  100.00 --     --     --     --     100.00 u_ahb_sva 
+

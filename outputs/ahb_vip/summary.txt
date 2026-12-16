@@ -1,29 +1,39 @@
-AHB=vip  SEED=1  2026-11-25 12:17
+AHB=vip  2026-12-16 10:56
 
-ahb_ctrl0reg_test      UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 0
-ahb_dsicmdreg_test     UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 0
-ahb_dsilngreg_test     UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 0
-ahb_payloadreg_test    UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 0
-dsi_frame5_test        UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 150
-frame_10_test          UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 300
-lane_0_test            UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-lane_1_test            UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-lane_2_test            UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-lane_3_test            UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-mipi_test              UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 0
-pixel_black_test       UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-pixel_blue_test        UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-pixel_green_test       UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-pixel_high_test        UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-pixel_low_test         UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-pixel_random_test      UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-pixel_red_test         UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-pixel_white_test       UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-resol_fullhd_test      UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 4147200
-resol_hd_test          UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 1843200
-resol_normal_test      UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-resol_random_test      UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 614400
-resol_vga_test         UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 614400
-vsync_10_test          UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-vsync_5_test           UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
-vsync_random_test      UVM_ERROR :    0   UVM_FATAL :    0   Matched Pixels : 60
+ahb_allreg_test        PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :        0  CRC checks :     0  Seed : 2427941571
+ahb_ctrl0reg_test      PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :        0  CRC checks :     0  Seed : 1516870484
+ahb_dsicmdreg_test     PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :        0  CRC checks :     0  Seed : 718880723
+ahb_dsilngreg_test     PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :        0  CRC checks :     0  Seed : 3356224526
+ahb_payloadreg_test    PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :        0  CRC checks :     0  Seed : 1953470020
+dsi_frame5_test        PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      150  CRC checks :    15  Seed : 2067097251
+frame_10_test          PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      300  CRC checks :    30  Seed : 516700462
+lane_0_test            PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 1041466790
+lane1_sweep_test       PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      108  CRC checks :     5  Seed : 2698985759
+lane_1_test            PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 2170213963
+lane2_sweep_test       PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      199  CRC checks :     8  Seed : 388242090
+lane_2_test            PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 4057427290
+lane3_sweep_test       PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      124  CRC checks :     5  Seed : 2550115529
+lane_3_test            PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 1639082907
+lane4_sweep_test       PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      285  CRC checks :    16  Seed : 3041133652
+mipi_test              PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :        0  CRC checks :     0  Seed : 2150532073
+pixel_black_test       PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 683930563
+pixel_blue_test        PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 2418325874
+pixel_green_test       PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 172626407
+pixel_high_test        PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 3830136156
+pixel_low_test         PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 1922944641
+pixel_marker_test      PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       90  CRC checks :     9  Seed : 3017591374
+pixel_random_test      PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 3167745466
+pixel_red_test         PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 733342045
+pixel_white_test       PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 3174774261
+random_stream_test     PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      296  CRC checks :    10  Seed : 4078080464
+resol_fullhd_test      PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :  4147200  CRC checks :  2160  Seed : 246009232
+resol_hd_test          PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :  1843200  CRC checks :  1440  Seed : 619194534
+resol_normal_test      PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 3950545392
+resol_random_test      PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :  4147200  CRC checks :  2160  Seed : 3256718539
+resol_vga_test         PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :   614400  CRC checks :   960  Seed : 3486543288
+sync_sweep_test        PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :      120  CRC checks :    12  Seed : 1060737939
+vsync_10_test          PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 2222979783
+vsync_5_test           PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 945493480
+vsync_random_test      PASS  UVM_ERROR :    0  UVM_FATAL :    0  SVA fails :   0  Matched Pixels :       60  CRC checks :     6  Seed : 3721032882
+
+TOTAL: 35 pass, 0 fail

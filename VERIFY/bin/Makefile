@@ -97,10 +97,11 @@ COMMON_COMPILE_OPTS += -CFLAGS "-DVCS -fPIC"
 COMMON_COMPILE_OPTS += +warn=noLCA_FEATURES_ENABLED
 
 #-------------------------------------------------------------------------------
-# ASSERTION COVERAGE ONLY
+# COVERAGE: code coverage on the DUT (cm_hier.cfg), assertions; covergroups are always on
 #-------------------------------------------------------------------------------
 
-COMMON_COMPILE_OPTS += -cm assert
+COV_METRICS = line+cond+branch+fsm+assert
+COMMON_COMPILE_OPTS += -cm $(COV_METRICS) -cm_hier ./cm_hier.cfg -cm_assert_hier ./cm_assert_hier.cfg
 
 #-------------------------------------------------------------------------------
 # TOP
@@ -215,16 +216,16 @@ ifeq ($(DUMP),1)
 endif
 
 #-------------------------------------------------------------------------------
-# ASSERTION COVERAGE DURING SIMULATION
+# COVERAGE DURING SIMULATION: one coverage test name per test and seed, so urg merges the regression
 #-------------------------------------------------------------------------------
 
-COMMON_RUN_OPTS += -cm assert
+COMMON_RUN_OPTS += -cm $(COV_METRICS) -cm_name $(UVM_TEST)_$(SEED)
 
 #===============================================================================
 # TEST TARGETS
 #===============================================================================
 
-.PHONY: help info clean vip compile run report functional_cov assertion_cov cov all regress run_test0 run_test1 run_test2 run_test3 run_test4 run_test5 run_test6 run_test7 run_test8 run_test9 run_test10 run_test11 run_test12 run_test13 run_test14 run_test15 run_test16 run_test17 run_test18 run_test19 run_test20 run_test21 run_test22 run_test23 run_test24 run_test25 run_test26
+.PHONY: help info clean vip compile run report functional_cov assertion_cov cov all regress run_test0 run_test1 run_test2 run_test3 run_test4 run_test5 run_test6 run_test7 run_test8 run_test9 run_test10 run_test11 run_test12 run_test13 run_test14 run_test15 run_test16 run_test17 run_test18 run_test19 run_test20 run_test21 run_test22 run_test23 run_test24 run_test25 run_test26 run_test27 run_test28 run_test29 run_test30 run_test31 run_test32 run_test33 run_test34
 
 help:
 	@echo ""
@@ -269,6 +270,14 @@ help:
 	@echo "  make run_test24      ahb_dsicmdreg_test  (AHB DSI command register)"
 	@echo "  make run_test25      ahb_dsilngreg_test  (AHB DSI length register)"
 	@echo "  make run_test26      ahb_ctrl0reg_test  (AHB control 0 register)"
+	@echo "  make run_test27      ahb_allreg_test  (all 13 registers: reset, patterns, read-only)"
+	@echo "  make run_test28      pixel_marker_test  (payload bytes equal to framing bytes)"
+	@echo "  make run_test29      lane1_sweep_test  (1 lane: every last-beat case, short and long lines)"
+	@echo "  make run_test30      lane2_sweep_test  (2 lanes: every last-beat case, short and long lines)"
+	@echo "  make run_test31      lane3_sweep_test  (3 lanes: short and long lines)"
+	@echo "  make run_test32      lane4_sweep_test  (4 lanes: every last-beat case, short and long lines)"
+	@echo "  make run_test33      sync_sweep_test  (VSYNC/HSYNC width classes, random widths)"
+	@echo "  make run_test34      random_stream_test  (random lanes, line length, frames, sync, pixels)"
 	@echo ""
 	@echo "Coverage/report targets: make report | make functional_cov | make assertion_cov | make cov"
 	@echo ""
@@ -413,10 +422,35 @@ run_test25:clean
 run_test26:clean
 	@$(MAKE) --no-print-directory run UVM_TEST=ahb_ctrl0reg_test
 
+run_test27:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=ahb_allreg_test
+
+run_test29:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=lane1_sweep_test
+
+run_test30:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=lane2_sweep_test
+
+run_test31:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=lane3_sweep_test
+
+run_test32:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=lane4_sweep_test
+
+run_test33:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=sync_sweep_test
+
+run_test34:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=random_stream_test
+
+run_test28:clean
+	@$(MAKE) --no-print-directory run UVM_TEST=pixel_marker_test
+
+
 # Run all test classes sequentially. Compile only once, then preserve one log per test.
 regress: compile
 	@set -e; \
-	for test in mipi_test lane_0_test lane_1_test lane_2_test lane_3_test dsi_frame5_test frame_10_test vsync_random_test vsync_5_test vsync_10_test pixel_random_test pixel_white_test pixel_black_test pixel_red_test pixel_green_test pixel_blue_test pixel_low_test pixel_high_test resol_random_test resol_normal_test resol_hd_test resol_fullhd_test resol_vga_test ahb_payloadreg_test ahb_dsicmdreg_test ahb_dsilngreg_test ahb_ctrl0reg_test; do \
+	for test in mipi_test lane_0_test lane_1_test lane_2_test lane_3_test dsi_frame5_test frame_10_test vsync_random_test vsync_5_test vsync_10_test pixel_random_test pixel_white_test pixel_black_test pixel_red_test pixel_green_test pixel_blue_test pixel_low_test pixel_high_test resol_random_test resol_normal_test resol_hd_test resol_fullhd_test resol_vga_test ahb_payloadreg_test ahb_dsicmdreg_test ahb_dsilngreg_test ahb_ctrl0reg_test ahb_allreg_test pixel_marker_test lane1_sweep_test lane2_sweep_test lane3_sweep_test lane4_sweep_test sync_sweep_test random_stream_test; do \
 	  echo ""; echo "============================================================"; \
 	  echo "REGRESSION: $$test"; \
 	  echo "============================================================"; \

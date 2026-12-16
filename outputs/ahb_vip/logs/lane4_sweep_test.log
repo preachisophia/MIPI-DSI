@@ -1,0 +1,808 @@
+Command: /home/sophia/MIPI-DSI-v2/VERIFY/bin/./simv +UVM_TESTNAME=lane4_sweep_test +ntb_random_seed_automatic +UVM_NO_RELNOTES +print_uvm_hier +UVM_VERBOSITY=UVM_MEDIUM +ENABLE_DUMP -cm line+cond+branch+fsm+assert -cm_name lane4_sweep_test_random -l ./logs/lane4_sweep_test.log -cm_dir ./mipi_cov.vdb
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP2_Full64; Runtime version R-2020.12-SP2_Full64;  Dec 16 10:48 2026
+NOTE: automatic random seed used: 3041133652
+UVM_INFO @ 0: reporter [RNTST] Running test lane4_sweep_test...
+*Verdi* Loading libsscore_vcs202012.so
+FSDB Dumper for VCS, Release Verdi_R-2020.12-SP2, Linux x86_64/64bit, 05/23/2021
+(C) 1996 - 2021 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file './mydump.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : End of traversing.
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/common/V-2023.12/sverilog/src/vcs/svt_sequence_item_base.svp(2336) @ 0: reporter [new] VCS-SV simulation.
+TimeScale of svt_uvm_pkg is 1 ns / 1 ns 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/common/V-2023.12/sverilog/src/vcs/svt_sequence_item_base.svp(2336) @ 0: reporter [new] VIP Vendor: Synopsys, VIP Suite: SVT, VIP Version: V-2023.12
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/common/V-2023.12/sverilog/src/vcs/svt_sequence_item_base.svp(2336) @ 0: reporter [new] DESIGNWARE_HOME@compile: /tools/synopsys/vc-vip_vV-2023.12/.
+TimeScale of svt_uvm_pkg is 1 ns / 1 ns 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/common/V-2023.12/sverilog/src/vcs/svt_sequence_item_base.svp(5754) @ 0: reporter [new] VIP Vendor: Synopsys, VIP Suite: AMBA-AHB, VIP Version: V-2023.12
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_system_env_svt/sverilog/src/vcs/svt_ahb_system_env.svp(308) @ 0: uvm_test_top.e_h.ahb_agth [build_phase] VIP Interface hierarchy = top.h_if
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_agent_svt/sverilog/src/vcs/svt_ahb_master_agent.svp(272) @ 0: uvm_test_top.e_h.ahb_agth.master[0] [build_phase] VIP Interface hierarchy = top.h_if.master_if[0]
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_system_env_svt/sverilog/src/vcs/svt_ahb_system_env.svp(749) @ 0: uvm_test_top.e_h.ahb_agth [end_of_elaboration_phase] *************** AHB System Configuration ***************
+----------------------------------------------------------------------------------------------------------------------------------------------
+Name                                                                      Type                                 Size  Value                    
+----------------------------------------------------------------------------------------------------------------------------------------------
+ahb_cfg                                                                   svt_ahb_system_configuration         -     @868                     
+  bus_cfg                                                                 object                               -     <null>                   
+  master_cfg                                                              da(object)                           1     -                        
+    [0]                                                                   svt_ahb_master_configuration         -     @1040                    
+      slave_addr_ranges                                                   da(object)                           0     -                        
+      dest_addr_mappers                                                   da(object)                           0     -                        
+      source_addr_mappers                                                 da(object)                           0     -                        
+      sys_cfg                                                             svt_ahb_system_configuration         -     @675                     
+      inst                                                                string                               9     master[0]                
+      no_dut                                                              integral                             1     'b0                      
+      no_dut_xact_limit                                                   integral                             32    'd100                    
+      enable_signal_callbacks                                             integral                             1     'b0                      
+      enable_sled                                                         integral                             1     'b0                      
+      enable_runtime_trace_recording                                      integral                             1     'b0                      
+      filter_psdisplay_short                                              qda                                  0     -                        
+      pa_format_type                                                      svt_xml_writer::format_type_enum     32    FSDB                     
+      data_idle_value                                                     idle_val_enum                        32    INACTIVE_X_VAL           
+      data_busy_value                                                     busy_val_enum                        32    INACTIVE_PREV_VALUE      
+      control_idle_value                                                  idle_val_enum                        32    INACTIVE_LOW_VAL         
+      addr_idle_value                                                     idle_val_enum                        32    INACTIVE_LOW_VAL         
+      invariant_mode                                                      invariant_mode_enum                  32    NO_INVARIANT             
+      ahb_interface_type                                                  ahb_interface_type_enum              32    AHB                      
+      perf_inactivity_algorithm_type                                      perf_inactivity_algorithm_type_enum  32    EXCLUDE_ALL              
+      port_id                                                             integral                             32    'd0                      
+      amba_system_port_id                                                 integral                             32    -1                       
+      initialize_output_signals_at_start                                  integral                             1     'b0                      
+      nseq_during_last_beat_second_cycle_error                            integral                             1     'b0                      
+      is_active                                                           integral                             1     'b1                      
+      silent_mode                                                         integral                             1     'b0                      
+      signal_valid_during_reset_checks_enable                             integral                             1     'b1                      
+      retain_data_bus_val                                                 integral                             1     'b1                      
+      enable_xml_gen                                                      integral                             1     'b0                      
+      control_huser_enable                                                integral                             1     'b0                      
+      extended_mem_enable                                                 integral                             1     'b0                      
+      secure_enable                                                       integral                             1     'b0                      
+      enable_ebt_for_incr                                                 integral                             1     'b1                      
+      data_huser_enable                                                   integral                             1     'b0                      
+      end_incr_with_busy                                                  integral                             1     'b0                      
+      wait_state_timeout                                                  integral                             32    'd0                      
+      xact_timeout                                                        integral                             32    'd0                      
+      split_state_timeout                                                 integral                             32    'd0                      
+      addr_width                                                          integral                             32    'd32                     
+      log_base_2_data_width                                               integral                             32    'd0                      
+      data_width                                                          integral                             32    'd32                     
+      control_huser_width                                                 integral                             32    'd32                     
+      data_huser_width                                                    integral                             32    'd64                     
+      combine_unaligned_transfer_beat_values                              integral                             1     'b1                      
+      use_tlm_generic_payload                                             integral                             1     'b0                      
+      use_pv_socket                                                       integral                             1     'b0                      
+      enable_tracing                                                      integral                             1     'b0                      
+      enable_reporting                                                    integral                             1     'b0                      
+      protocol_checks_enable                                              integral                             1     'b1                      
+      protocol_checks_coverage_enable                                     integral                             1     'b0                      
+      pass_check_cov                                                      integral                             1     'b1                      
+      toggle_coverage_enable                                              integral                             1     'b0                      
+      state_coverage_enable                                               integral                             1     'b0                      
+      transaction_coverage_enable                                         integral                             1     'b0                      
+      trans_cross_ahb_hburst_hlock_hsize_enable                           integral                             1     'b1                      
+      trans_cross_ahb_burst_with_busy_enable                              integral                             1     'b1                      
+      trans_cross_ahb_hburst_num_wait_cycles_enable                       integral                             1     'b1                      
+      trans_cross_ahb_hburst_haddr_enable                                 integral                             1     'b1                      
+      trans_cross_ahb_hburst_hresp_enable                                 integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot0_enable                                integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot1_enable                                integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot2_enable                                integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot3_enable                                integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot3_ex_enable                             integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot4_ex_enable                             integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot5_ex_enable                             integral                             1     'b1                      
+      trans_cross_ahb_hburst_hprot6_ex_enable                             integral                             1     'b1                      
+      trans_cross_ahb_hburst_hnonsec_enable                               integral                             1     'b1                      
+      trans_cross_ahb_hburst_haddr_hsize_enable                           integral                             1     'b1                      
+      trans_cross_ahb_hburst_hsize_enable                                 integral                             1     'b1                      
+      trans_cross_ahb_hburst_enable                                       integral                             1     'b1                      
+      trans_cross_ahb_hburst_hlock_enable                                 integral                             1     'b1                      
+      trans_cross_ahb_page_boundary_size_enable                           integral                             1     'b1                      
+      trans_cross_ahb_size_addr_align_enable                              integral                             1     'b1                      
+      trans_cross_ahb_burst_incr_number_of_beats_enable                   integral                             1     'b1                      
+      trans_cross_ahb_burst_wrapped_addr_boundary_enable                  integral                             1     'b1                      
+      trans_cross_ahb_num_busy_cycles_enable                              integral                             1     'b1                      
+      trans_cross_ahb_num_wait_cycles_enable                              integral                             1     'b1                      
+      trans_cross_ahb_htrans_xact_enable                                  integral                             1     'b1                      
+      trans_ahb_hmaster_enable                                            integral                             1     'b1                      
+      trans_ahb_hready_in_when_hsel_high_enable                           integral                             1     'b1                      
+      trans_ahb_full_hresp_first_beat_enable                              integral                             1     'b1                      
+      trans_ahb_full_hresp_first_beat_ahb_lite_enable                     integral                             1     'b1                      
+      trans_ahb_beat_hresp_transistion_continue_on_error_ahb_full_enable  integral                             1     'b1                      
+      trans_ahb_beat_hresp_transistion_continue_on_error_ahb_lite_enable  integral                             1     'b1                      
+      trans_ahb_beat_hresp_transistion_abort_on_error_ahb_full_enable     integral                             1     'b1                      
+      trans_ahb_beat_hresp_transistion_abort_on_error_ahb_lite_enable     integral                             1     'b1                      
+      trans_ahb_idle_to_nseq_hready_low_enable                            integral                             1     'b1                      
+      trans_ahb_htrans_cov_diff_xact_ahb_full_enable                      integral                             1     'b1                      
+      trans_ahb_hresp_all_beat_ahb_lite_enable                            integral                             1     'b1                      
+      trans_ahb_hresp_all_beat_ahb_full_enable                            integral                             1     'b1                      
+      trans_ahb_htrans_transition_write_xact_enable                       integral                             1     'b1                      
+      trans_ahb_htrans_transition_write_xact_hready_enable                integral                             1     'b1                      
+      trans_ahb_htrans_transition_read_xact_enable                        integral                             1     'b1                      
+      trans_ahb_htrans_transition_read_xact_hready_enable                 integral                             1     'b1                      
+      trans_ahb_hburst_transition_enable                                  integral                             1     'b1                      
+      perf_exclude_inactive_periods_for_throughput                        integral                             1     'b0                      
+      display_xact_phase_messages                                         integral                             1     'b0                      
+      trace_file_name                                                     string                               0     ""                       
+      perf_recording_interval                                             real                                 64    0.000000                 
+      perf_max_write_xact_latency                                         real                                 64    -1.000000                
+      perf_min_write_xact_latency                                         real                                 64    -1.000000                
+      perf_avg_max_write_xact_latency                                     real                                 64    -1.000000                
+      perf_avg_min_write_xact_latency                                     real                                 64    -1.000000                
+      perf_max_read_xact_latency                                          real                                 64    -1.000000                
+      perf_min_read_xact_latency                                          real                                 64    -1.000000                
+      perf_avg_max_read_xact_latency                                      real                                 64    -1.000000                
+      perf_avg_min_read_xact_latency                                      real                                 64    -1.000000                
+      perf_max_read_throughput                                            real                                 64    -1.000000                
+      perf_min_read_throughput                                            real                                 64    -1.000000                
+      perf_max_write_throughput                                           real                                 64    -1.000000                
+      perf_min_write_throughput                                           real                                 64    -1.000000                
+      max_retries                                                         integral                             32    -1                       
+      drive_z_before_grant                                                integral                             1     'b0                      
+      assert_hbusreq_for_one_cycle_after_bus_ownership_granted            integral                             1     'b0                      
+      generate_hbstrb_and_hunalign                                        integral                             1     'b0                      
+      drive_addr_ctrl_signals_along_with_busreq_assertion                 integral                             1     'b0                      
+      nseq_in_second_cycle_error_response_for_single_burst                integral                             1     'b0                      
+      allow_both_continue_and_abort_on_error_resp_policy                  integral                             1     'b0                      
+      busy_ignore_waits                                                   integral                             1     'b0                      
+      rebuild_burst_type                                                  rebuild_burst_type_enum              32    REBUILD_BURST_TYPE_INCR  
+      uvm_reg_enable                                                      integral                             1     'b0                      
+  slave_cfg                                                               da(object)                           0     -                        
+  slave_addr_ranges                                                       da(object)                           0     -                        
+  inst                                                                    string                               25    uvm_test_top.e_h.ahb_agth
+  no_dut                                                                  integral                             1     'b0                      
+  no_dut_xact_limit                                                       integral                             32    'd100                    
+  enable_signal_callbacks                                                 integral                             1     'b0                      
+  enable_sled                                                             integral                             1     'b0                      
+  enable_runtime_trace_recording                                          integral                             1     'b0                      
+  filter_psdisplay_short                                                  qda                                  0     -                        
+  system_id                                                               integral                             32    'd0                      
+  common_clock_mode                                                       integral                             1     'b1                      
+  common_reset_mode                                                       integral                             1     'b1                      
+  num_masters                                                             integral                             32    'd1                      
+  num_slaves                                                              integral                             32    'd0                      
+  participating_masters                                                   qda                                  0     -                        
+  participating_slaves                                                    qda                                  0     -                        
+  use_bus                                                                 integral                             1     'b0                      
+  system_monitor_enable                                                   integral                             1     'b0                      
+  system_coverage_enable                                                  integral                             1     'b1                      
+  system_ahb_all_masters_grant_enable                                     integral                             1     'b1                      
+  system_ahb_all_masters_busreq_enable                                    integral                             1     'b1                      
+  system_ahb_cross_all_masters_busreq_grant_enable                        integral                             1     'b1                      
+  system_ahb_all_slaves_selected_enable                                   integral                             1     'b1                      
+  system_ahb_slaves_selection_sequence_enable                             integral                             1     'b1                      
+  protocol_checks_coverage_enable                                         integral                             1     'b0                      
+  pass_check_cov                                                          integral                             1     'b1                      
+  display_summary_report                                                  integral                             1     'b0                      
+  display_perf_summary_report                                             integral                             1     'b0                      
+  ahb3                                                                    integral                             1     'b0                      
+  ahb5                                                                    integral                             1     'b0                      
+  count_busy_only_during_hready_high                                      integral                             1     'b0                      
+  ahb_lite                                                                integral                             1     'b0                      
+  ahb_lite_multilayer                                                     integral                             1     'b0                      
+  allow_slaves_with_overlapping_addr                                      integral                             1     'b0                      
+  disable_locked_transaction_support                                      integral                             1     'b0                      
+  little_endian                                                           integral                             1     'b1                      
+  default_master                                                          integral                             32    'd0                      
+  dummy_master                                                            integral                             32    'd0                      
+  error_response_policy                                                   error_response_policy_enum           32    ABORT_ON_ERROR           
+  master_error_response_policy                                            qda                                  0     -                        
+  default_slave                                                           integral                             32    -1                       
+  default_slave_resp_check                                                integral                             1     'b0                      
+  decoder_hsel_assert_check                                               integral                             1     'b0                      
+  max_num_rebuild_attempts_on_retry_resp                                  integral                             32    -1                       
+  enable_complex_memory_map                                               integral                             1     'b0                      
+  multi_hsel_enable                                                       qda                                  0     -                        
+  multi_hsel_width                                                        qda                                  0     -                        
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+----------------------------------------------------------------------------------------------
+Name                                         Type                                  Size  Value
+----------------------------------------------------------------------------------------------
+uvm_test_top                                 lane4_sweep_test                      -     @636 
+  e_h                                        env                                   -     @666 
+    ahb_agth                                 svt_ahb_system_env                    -     @824 
+      master[0]                              svt_ahb_master_agent                  -     @1187
+        driver                               svt_ahb_master                        -     @1544
+          rsp_port                           uvm_analysis_port                     -     @1563
+          seq_item_port                      uvm_seq_item_pull_port                -     @1553
+          cfg                                svt_ahb_master_configuration          -     @1838
+        monitor                              svt_ahb_master_monitor                -     @1579
+          item_observed_port                 uvm_analysis_port                     -     @1592
+          item_observed_port_intercept       uvm_component                         -     @1602
+            m_export                         uvm_analysis_imp                      -     @1621
+            m_port                           uvm_analysis_port                     -     @1611
+          tlm_generic_payload_observed_port  uvm_analysis_port                     -     @1632
+          cfg                                svt_ahb_master_configuration          -     @1849
+        sequencer                            svt_ahb_master_transaction_sequencer  -     @1379
+          rsp_export                         uvm_analysis_export                   -     @1388
+          seq_item_export                    uvm_seq_item_pull_imp                 -     @1506
+          tlm_gp_seq_item_port               uvm_seq_item_pull_port                -     @1533
+          vlog_cmd_put_export                uvm_blocking_put_imp                  -     @1523
+          cfg                                svt_ahb_master_configuration          -     @1973
+          arbitration_queue                  array                                 0     -    
+          lock_queue                         array                                 0     -    
+          num_last_reqs                      integral                              32    'd1  
+          num_last_rsps                      integral                              32    'd1  
+        cfg                                  svt_ahb_master_configuration          -     @1361
+      sequencer                              svt_ahb_system_sequencer              -     @1205
+        rsp_export                           uvm_analysis_export                   -     @1214
+        seq_item_export                      uvm_seq_item_pull_imp                 -     @1332
+        cfg                                  svt_ahb_system_configuration          -     @675 
+        arbitration_queue                    array                                 0     -    
+        lock_queue                           array                                 0     -    
+        num_last_reqs                        integral                              32    'd1  
+        num_last_rsps                        integral                              32    'd1  
+      cfg                                    svt_ahb_system_configuration          -     @868 
+    dc_agth                                  dc_agent                              -     @838 
+      dc_drvh                                dc_driver                             -     @2141
+        rsp_port                             uvm_analysis_port                     -     @2160
+        seq_item_port                        uvm_seq_item_pull_port                -     @2150
+      dc_monh                                dc_monitor                            -     @1995
+        dc_port                              uvm_analysis_port                     -     @2171
+      dc_sqrh                                dc_seqr                               -     @2004
+        rsp_export                           uvm_analysis_export                   -     @2013
+        seq_item_export                      uvm_seq_item_pull_imp                 -     @2131
+        arbitration_queue                    array                                 0     -    
+        lock_queue                           array                                 0     -    
+        num_last_reqs                        integral                              32    'd1  
+        num_last_rsps                        integral                              32    'd1  
+    ppi_agth                                 ppi_agent                             -     @847 
+      ppi_monh                               ppi_monitor                           -     @2193
+        ppi_port                             uvm_analysis_port                     -     @2202
+    sb_h                                     sb                                    -     @856 
+      dc_fifo                                uvm_tlm_analysis_fifo #(T)            -     @2213
+        analysis_export                      uvm_analysis_imp                      -     @2262
+        get_ap                               uvm_analysis_port                     -     @2252
+        get_peek_export                      uvm_get_peek_imp                      -     @2232
+        put_ap                               uvm_analysis_port                     -     @2242
+        put_export                           uvm_put_imp                           -     @2222
+      ppi_fifo                               uvm_tlm_analysis_fifo #(T)            -     @2272
+        analysis_export                      uvm_analysis_imp                      -     @2321
+        get_ap                               uvm_analysis_port                     -     @2311
+        get_peek_export                      uvm_get_peek_imp                      -     @2291
+        put_ap                               uvm_analysis_port                     -     @2301
+        put_export                           uvm_put_imp                           -     @2281
+----------------------------------------------------------------------------------------------
+
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 0: uvm_test_top [LANE_SWEEP] 4 lanes, 21-pixel lines (105 bytes, last beat on 1 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/common/V-2023.12/sverilog/src/vcs/svt_agent.svp(405) @ 1: uvm_test_top.e_h.ahb_agth.master[0] [display_checked_out_features] VIP Vendor: Synopsys, VIP Suite: AMBA-AHB, VIP License: VIP-AMBA-AHB-SVT
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/common/V-2023.12/sverilog/src/vcs/svt_env.svp(719) @ 1: uvm_test_top.e_h.ahb_agth [display_checked_out_features] VIP Vendor: Synopsys, VIP Suite: AMBA-AHB, VIP License: VIP-AMBA-AHB-SVT
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d0) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 15: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d1) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 25: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d2) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 35: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d0) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 35: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d3) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 45: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d1) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 45: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d4) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 55: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d2) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 55: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=63 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 65: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d3) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 75: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d4) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = 801046
+pixel_data[1] = 23e78f
+pixel_data[2] = c0426b
+pixel_data[3] = eb07d1
+pixel_data[4] = c312e7
+pixel_data[5] = 30b149
+pixel_data[6] = 362845
+pixel_data[7] = e6d4f5
+pixel_data[8] = 74c197
+pixel_data[9] = a261f4
+pixel_data[10] = 270e43
+pixel_data[11] = 3e8849
+pixel_data[12] = 22ab85
+pixel_data[13] = ddaf05
+pixel_data[14] = 389c6d
+pixel_data[15] = d100e6
+pixel_data[16] = 2fcada
+pixel_data[17] = 5dca7f
+pixel_data[18] = fa6ba9
+pixel_data[19] = 81ae94
+pixel_data[20] = 013353
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 639: uvm_test_top.e_h.sb_h [SB_MATCH] frame 0 line 0: 21 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[21] = 7f8959
+pixel_data[22] = 8c4d53
+pixel_data[23] = f4c0df
+pixel_data[24] = 665aa7
+pixel_data[25] = 7172f4
+pixel_data[26] = abff95
+pixel_data[27] = 18bd27
+pixel_data[28] = bdd5ac
+pixel_data[29] = 6874c8
+pixel_data[30] = e7f5dd
+pixel_data[31] = 2aacaf
+pixel_data[32] = d2f8b1
+pixel_data[33] = f733e3
+pixel_data[34] = 6267f5
+pixel_data[35] = 66df92
+pixel_data[36] = 1e9122
+pixel_data[37] = 70ce0f
+pixel_data[38] = 481257
+pixel_data[39] = 86b731
+pixel_data[40] = 0521b7
+pixel_data[41] = 795881
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 1047: uvm_test_top.e_h.sb_h [SB_MATCH] frame 0 line 1: 21 pixels match, ECC and CRC ok
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 1105: uvm_test_top.e_h.sb_h [SB_DRAIN] all 2 lines compared
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 1105: uvm_test_top [LANE_SWEEP] 4 lanes, 5-pixel lines (57 bytes, last beat on 1 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 1105: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d5) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 1105: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d6) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 1115: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d7) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 1125: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d5) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 1125: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d8) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 1135: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d6) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 1135: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d9) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 1145: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d7) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 1145: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=15 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 1155: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d8) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 1165: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d9) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 1499: uvm_test_top.e_h.sb_h [SB_MATCH] frame 1 line 0: 5 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = 541914
+pixel_data[1] = c74794
+pixel_data[2] = 72f393
+pixel_data[3] = d13349
+pixel_data[4] = 0a7591
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 1751: uvm_test_top.e_h.sb_h [SB_MATCH] frame 1 line 1: 5 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[5] = 5a5365
+pixel_data[6] = 2783f6
+pixel_data[7] = 3bd274
+pixel_data[8] = 29efc6
+pixel_data[9] = c4e502
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 1999: uvm_test_top.e_h.sb_h [SB_MATCH] frame 1 line 2: 5 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 2
+pixel_data[10] = e23a87
+pixel_data[11] = 11ff43
+pixel_data[12] = 6e18e2
+pixel_data[13] = 81dacb
+pixel_data[14] = e729f4
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 2105: uvm_test_top.e_h.sb_h [SB_DRAIN] all 5 lines compared
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 2105: uvm_test_top [LANE_SWEEP] 4 lanes, 24-pixel lines (114 bytes, last beat on 2 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2105: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d10) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2105: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d11) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2115: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d12) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2125: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d10) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2125: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d13) LOCK('b0) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2135: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d11) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2135: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d14) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2145: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d12) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 2145: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=72 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2155: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d13) LOCK('b0) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2165: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d14) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = abacc1
+pixel_data[1] = eb81c9
+pixel_data[2] = acd085
+pixel_data[3] = cde8bd
+pixel_data[4] = 67639c
+pixel_data[5] = 26155d
+pixel_data[6] = 7d54aa
+pixel_data[7] = a8d044
+pixel_data[8] = 146987
+pixel_data[9] = 27c34c
+pixel_data[10] = f92c4d
+pixel_data[11] = 84105b
+pixel_data[12] = 0fe19f
+pixel_data[13] = c12cc2
+pixel_data[14] = d9799a
+pixel_data[15] = c80e33
+pixel_data[16] = d86d18
+pixel_data[17] = 389b7c
+pixel_data[18] = 06079b
+pixel_data[19] = 9716e6
+pixel_data[20] = 777fd9
+pixel_data[21] = 754405
+pixel_data[22] = 5e4dfb
+pixel_data[23] = 9f22ba
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 2735: uvm_test_top.e_h.sb_h [SB_MATCH] frame 2 line 0: 24 pixels match, ECC and CRC ok
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 2785: uvm_test_top.e_h.sb_h [SB_DRAIN] all 6 lines compared
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 2785: uvm_test_top [LANE_SWEEP] 4 lanes, 8-pixel lines (66 bytes, last beat on 2 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2785: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d15) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2795: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d16) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2805: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d17) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2815: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d15) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2815: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d18) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2825: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d16) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 2825: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d19) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2835: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d17) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 2835: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=24 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2845: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d18) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 2855: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d19) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = 7ba143
+pixel_data[1] = 35898b
+pixel_data[2] = cd2213
+pixel_data[3] = 4f87d7
+pixel_data[4] = 966ba6
+pixel_data[5] = c59bdf
+pixel_data[6] = bd444b
+pixel_data[7] = 377d2f
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 3259: uvm_test_top.e_h.sb_h [SB_MATCH] frame 3 line 0: 8 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[8] = 6dffbb
+pixel_data[9] = f3221b
+pixel_data[10] = 2a119b
+pixel_data[11] = a03326
+pixel_data[12] = 24f3d9
+pixel_data[13] = 6c9b43
+pixel_data[14] = daca77
+pixel_data[15] = 715883
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 3539: uvm_test_top.e_h.sb_h [SB_MATCH] frame 3 line 1: 8 pixels match, ECC and CRC ok
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 3635: uvm_test_top.e_h.sb_h [SB_DRAIN] all 8 lines compared
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 3635: uvm_test_top [LANE_SWEEP] 4 lanes, 43-pixel lines (171 bytes, last beat on 3 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 3635: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d20) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 3645: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d21) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 3655: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d22) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 3665: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d20) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 3665: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d23) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 3675: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d21) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 3675: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d24) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 3685: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d22) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 3685: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=129 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 3695: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d23) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 3705: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d24) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = 164337
+pixel_data[1] = 2e5f85
+pixel_data[2] = 68cde8
+pixel_data[3] = 01940f
+pixel_data[4] = 8a2fa5
+pixel_data[5] = 380f7d
+pixel_data[6] = 29908d
+pixel_data[7] = 320a8f
+pixel_data[8] = 196f3e
+pixel_data[9] = d39707
+pixel_data[10] = ec56a5
+pixel_data[11] = d037ce
+pixel_data[12] = f92e88
+pixel_data[13] = 7e48ed
+pixel_data[14] = f13b78
+pixel_data[15] = 8fefd7
+pixel_data[16] = 995b5e
+pixel_data[17] = a97b43
+pixel_data[18] = c6d96b
+pixel_data[19] = 6b8d24
+pixel_data[20] = 5e6ab7
+pixel_data[21] = fba562
+pixel_data[22] = abf92f
+pixel_data[23] = 3a5ac9
+pixel_data[24] = 969da6
+pixel_data[25] = dc111e
+pixel_data[26] = 9e742e
+pixel_data[27] = 361642
+pixel_data[28] = d2a791
+pixel_data[29] = a6e300
+pixel_data[30] = f93aa1
+pixel_data[31] = 9c7e9d
+pixel_data[32] = 2db85a
+pixel_data[33] = cf7f27
+pixel_data[34] = 01c294
+pixel_data[35] = 5213f9
+pixel_data[36] = 8349ae
+pixel_data[37] = 816db2
+pixel_data[38] = 308148
+pixel_data[39] = e4b670
+pixel_data[40] = 4673ce
+pixel_data[41] = 0e2d07
+pixel_data[42] = a22474
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 4511: uvm_test_top.e_h.sb_h [SB_MATCH] frame 4 line 0: 43 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[43] = bf4418
+pixel_data[44] = baea68
+pixel_data[45] = cf48b3
+pixel_data[46] = b20207
+pixel_data[47] = 177766
+pixel_data[48] = de747e
+pixel_data[49] = c1f673
+pixel_data[50] = 02864f
+pixel_data[51] = 90e037
+pixel_data[52] = 4ddf0b
+pixel_data[53] = 2a5ce2
+pixel_data[54] = 4aae88
+pixel_data[55] = f67928
+pixel_data[56] = bc04db
+pixel_data[57] = 19b852
+pixel_data[58] = 0a5534
+pixel_data[59] = d93b81
+pixel_data[60] = a29e33
+pixel_data[61] = 4a06b3
+pixel_data[62] = b8d2c5
+pixel_data[63] = 0c6e86
+pixel_data[64] = c99149
+pixel_data[65] = 28291d
+pixel_data[66] = 77ab1e
+pixel_data[67] = 1b77a9
+pixel_data[68] = 44a226
+pixel_data[69] = faa00b
+pixel_data[70] = 61ef35
+pixel_data[71] = 441bfe
+pixel_data[72] = fdb2ef
+pixel_data[73] = 8ec93c
+pixel_data[74] = 180557
+pixel_data[75] = 8df98f
+pixel_data[76] = 762e2c
+pixel_data[77] = 1bd8ae
+pixel_data[78] = 89f116
+pixel_data[79] = 7f0321
+pixel_data[80] = 7c2953
+pixel_data[81] = febbf8
+pixel_data[82] = d3452e
+pixel_data[83] = ca712f
+pixel_data[84] = c65861
+pixel_data[85] = bb03a7
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 5143: uvm_test_top.e_h.sb_h [SB_MATCH] frame 4 line 1: 43 pixels match, ECC and CRC ok
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 5235: uvm_test_top.e_h.sb_h [SB_DRAIN] all 10 lines compared
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 5235: uvm_test_top [LANE_SWEEP] 4 lanes, 3-pixel lines (51 bytes, last beat on 3 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5235: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d25) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5235: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d26) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5245: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d27) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5255: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d25) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5255: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d28) LOCK('b0) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5265: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d26) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5265: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d29) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5275: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d27) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 5275: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=9 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5285: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d28) LOCK('b0) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5295: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d29) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 5631: uvm_test_top.e_h.sb_h [SB_MATCH] frame 5 line 0: 3 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = 9c0aea
+pixel_data[1] = 4847d0
+pixel_data[2] = 38d915
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 5871: uvm_test_top.e_h.sb_h [SB_MATCH] frame 5 line 1: 3 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[3] = 7c4874
+pixel_data[4] = b018dc
+pixel_data[5] = afef6b
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 5885: uvm_test_top.e_h.sb_h [SB_DRAIN] all 12 lines compared
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 5885: uvm_test_top [LANE_SWEEP] 4 lanes, 46-pixel lines (180 bytes, last beat on 4 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5885: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d30) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5895: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d31) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5905: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d32) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5915: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d30) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5915: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d33) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5925: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d31) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 5925: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d34) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5935: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d32) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 5935: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=138 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5945: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d33) LOCK('b1) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 5955: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d34) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = 37f154
+pixel_data[1] = 9972c3
+pixel_data[2] = 40016b
+pixel_data[3] = 9bc7af
+pixel_data[4] = 03ca05
+pixel_data[5] = a1e10a
+pixel_data[6] = a4b21f
+pixel_data[7] = 9881a3
+pixel_data[8] = dda5cc
+pixel_data[9] = ce0183
+pixel_data[10] = c3910b
+pixel_data[11] = a1627b
+pixel_data[12] = 9abdea
+pixel_data[13] = 4f71c6
+pixel_data[14] = 7fa9fa
+pixel_data[15] = 7fd8d2
+pixel_data[16] = ab3fea
+pixel_data[17] = 296323
+pixel_data[18] = 6829ba
+pixel_data[19] = 68a639
+pixel_data[20] = 423ab1
+pixel_data[21] = a4e1c5
+pixel_data[22] = 4d37ca
+pixel_data[23] = 601528
+pixel_data[24] = 320b1f
+pixel_data[25] = d09365
+pixel_data[26] = 44c45f
+pixel_data[27] = 869a23
+pixel_data[28] = f56ca8
+pixel_data[29] = 9d86db
+pixel_data[30] = 8fe9ef
+pixel_data[31] = fb4193
+pixel_data[32] = 7f61b1
+pixel_data[33] = 87003b
+pixel_data[34] = 218658
+pixel_data[35] = 346e48
+pixel_data[36] = 87dcba
+pixel_data[37] = 9eb715
+pixel_data[38] = a78c79
+pixel_data[39] = aabdfe
+pixel_data[40] = 0fee63
+pixel_data[41] = ccd0d3
+pixel_data[42] = 6bd72c
+pixel_data[43] = 6081f8
+pixel_data[44] = 6fc85e
+pixel_data[45] = 37cec6
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 6851: uvm_test_top.e_h.sb_h [SB_MATCH] frame 6 line 0: 46 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[46] = cd3ee0
+pixel_data[47] = 407be4
+pixel_data[48] = 0897ec
+pixel_data[49] = f504c6
+pixel_data[50] = 8a0d9c
+pixel_data[51] = 2e20a8
+pixel_data[52] = 768de7
+pixel_data[53] = 50807e
+pixel_data[54] = 6fc5e6
+pixel_data[55] = 801999
+pixel_data[56] = d8dc5d
+pixel_data[57] = fadcfc
+pixel_data[58] = fdccfc
+pixel_data[59] = d7249f
+pixel_data[60] = e81b14
+pixel_data[61] = 0c5716
+pixel_data[62] = 31babe
+pixel_data[63] = 50df70
+pixel_data[64] = f6de0c
+pixel_data[65] = 7b6516
+pixel_data[66] = 78382f
+pixel_data[67] = 4653a0
+pixel_data[68] = f0f14f
+pixel_data[69] = d84c56
+pixel_data[70] = c73e4a
+pixel_data[71] = dc1e40
+pixel_data[72] = 13006a
+pixel_data[73] = eb8507
+pixel_data[74] = 41661a
+pixel_data[75] = 824c76
+pixel_data[76] = 274688
+pixel_data[77] = daca7e
+pixel_data[78] = 88b598
+pixel_data[79] = a6f3f2
+pixel_data[80] = 6dd4c7
+pixel_data[81] = 2c361b
+pixel_data[82] = 112c40
+pixel_data[83] = 2be5bf
+pixel_data[84] = 89f79c
+pixel_data[85] = a3b2c8
+pixel_data[86] = 285852
+pixel_data[87] = 31aefb
+pixel_data[88] = fd6523
+pixel_data[89] = a46a5f
+pixel_data[90] = 6c2ddc
+pixel_data[91] = 8731ce
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 7511: uvm_test_top.e_h.sb_h [SB_MATCH] frame 6 line 1: 46 pixels match, ECC and CRC ok
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 7595: uvm_test_top.e_h.sb_h [SB_DRAIN] all 14 lines compared
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/test/test.sv(261) @ 7595: uvm_test_top [LANE_SWEEP] 4 lanes, 2-pixel lines (48 bytes, last beat on 4 lanes)
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 7595: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d35) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 7605: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d36) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 7615: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d37) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 7625: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d35) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000000) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 7625: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d38) LOCK('b0) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 7635: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d36) LOCK('b0) XACT_TYPE(WRITE) ADDR('h40000004) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/ahb_master_svt/sverilog/src/vcs/svt_ahb_master_active_common.svp(290) @ 7635: uvm_test_top.e_h.ahb_agth.master[0] [start_transaction] Transaction started  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d39) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(INITIAL) CURR_DATA_BEAT_NUM('d0)   } 
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 7645: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d37) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000008) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ahb_agent/ahb_seqs.sv(113) @ 7645: uvm_test_top.e_h.ahb_agth.master[0].sequencer@@ahb_cfg [AHB_SETUP] DUT programmed: DI=3e WC=6 lanes=4
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 7655: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d38) LOCK('b0) XACT_TYPE(WRITE) ADDR('h4000000c) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /tools/synopsys/vc-vip_vV-2023.12/vip/svt/amba_svt/V-2023.12/sverilog/src/vcs/svt_ahb_master_common.svp(1554) @ 7665: uvm_test_top.e_h.ahb_agth.master[0] [complete_transaction] Transaction ended for  AHB transaction {PORT_ID('d0) PORT_NAME() OBJECT_NUM('d39) LOCK('b1) XACT_TYPE(WRITE) ADDR('h40000010) BURST_TYPE(SINGLE) BURST_LENGTH('d1) BURST_SIZE(BURST_SIZE_32BIT) STATUS(ACCEPT) CURR_DATA_BEAT_NUM('d0)   }  
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 7987: uvm_test_top.e_h.sb_h [SB_MATCH] frame 7 line 0: 2 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 0
+pixel_data[0] = 00f2bb
+pixel_data[1] = 2159e7
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(399) @ 8219: uvm_test_top.e_h.sb_h [SB_MATCH] frame 7 line 1: 2 pixels match, ECC and CRC ok
+*********************** DC DRIVER ****************************
+---------------DC_DRV FOR LINES ALONE----------------------
+DRIVER_LINE NUMBER = 1
+pixel_data[2] = 242e33
+pixel_data[3] = 47ea2d
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvm_tb/sb/sb.sv(419) @ 8235: uvm_test_top.e_h.sb_h [SB_DRAIN] all 16 lines compared
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 8335: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_monitor.sv(97) @ 8335: uvm_test_top.e_h.dc_agth.dc_monh [DC_MON] video lines observed: 16
+
+========================================
+           SCOREBOARD REPORT              
+========================================
+DC Lines               : 16
+PPI Beats              : 388
+Transmissions          : 16
+Long Packets           : 16
+Short Packets          : 64
+ECC Checks             : 16
+CRC Checks             : 16
+Matched Pixels         : 285
+Mismatched Pixels      : 0
+Pending DC Lines       : 0
+----------------------------------------
+LANE COVERAGE          : 58.33%
+TRANSMISSION COVERAGE  : 44.33%
+PACKET COVERAGE        : 50.00%
+LINE COVERAGE          : 75.00%
+PIXEL COVERAGE         : 77.78%
+========================================
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_catcher.svh(705) @ 8335: reporter [UVM/REPORT/CATCHER] 
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_server.svh(901) @ 8335: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  134
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[AHB_SETUP]     8
+[DC_MON]     1
+[LANE_SWEEP]     8
+[RNTST]     1
+[SB_DRAIN]     8
+[SB_MATCH]    16
+[TEST_DONE]     1
+[UVM/REPORT/CATCHER]     1
+[UVMTOP]     1
+[build_phase]     2
+[complete_transaction]    40
+[display_checked_out_features]     2
+[end_of_elaboration_phase]     1
+[new]     4
+[start_transaction]    40
+
+$finish called from file "/tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time                 8335
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/top.sv", 168: top.C_LINE_CLOSED, 2077 attempts, 16 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/top.sv", 169: top.C_PACKET_DONE, 2077 attempts, 16 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 62: top.u_ahb_sva.C_AHB_WRITE, 833 attempts, 40 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 63: top.u_ahb_sva.C_AHB_READ, 833 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 67: top.u_ahb_sva.C_AHB_BACK_TO_BACK, 833 attempts, 32 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/bench/mipi_ahb_sva.sv", 68: top.u_ahb_sva.C_AHB_WRITE_THEN_RD, 833 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 50: top.p_if.PPI_C1, 2077 attempts, 5 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 51: top.p_if.PPI_C2, 2077 attempts, 3 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 52: top.p_if.PPI_C3, 2077 attempts, 4 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 53: top.p_if.PPI_C4, 2077 attempts, 376 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 55: top.p_if.PPI_C5, 2077 attempts, 12 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/ppi_agent/ppi_if.sv", 56: top.p_if.PPI_C6, 2077 attempts, 0 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 58: top.d_if.C_DC_FRAME, 833 attempts, 8 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 59: top.d_if.C_DC_LINE, 833 attempts, 16 match
+"/home/sophia/MIPI-DSI-v2/VERIFY/uvc/agent_top/dc_agent/dc_if.sv", 60: top.d_if.C_DC_BLACK, 833 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 8335 ns
+CPU Time:      1.540 seconds;       Data structure size:   2.4Mb
+Wed Dec 16 10:48:21 2026
